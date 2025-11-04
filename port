@@ -1,0 +1,184 @@
+portfolio/
+│
+├─ index.html
+├─ style.css
+└─ img/
+   ├─ avatar.png
+   ├─ projeto1.png
+   ├─ projeto2.png
+   └─ projeto3.png
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="container text-center py-5">
+    <img src="img/avatar.png" alt="Avatar da Fernanda" class="rounded-circle mb-3" width="150" height="150">
+    <p class="lead">Eu sou Fernanda_</p>
+    <h1>Eu ensino Programação</h1>
+    <p>Sou Engenheira de Computação e Pedagoga. Ensino pensamento computacional para estudantes do Ensino Fundamental e Médio.</p>
+</header>
+
+<!-- Projetos -->
+<main class="container my-5">
+    <h2 class="mb-4 text-center">Meus Projetos</h2>
+    <div class="row g-4">
+
+        <!-- Projeto 1 -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="img/projeto1.png" class="card-img-top" alt="Projeto Biblioteca Virtual">
+                <div class="card-body">
+                    <h5 class="card-title">Minha Biblioteca</h5>
+                    <p class="card-text">Uma página web para apresentar meus livros favoritos, com informações sobre autores e links para compra.</p>
+                    <button type="button" class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#modal1">Ver projeto</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projeto 2 -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="img/projeto2.png" class="card-img-top" alt="Projeto IA Interativo">
+                <div class="card-body">
+                    <h5 class="card-title">Decidindo o Futuro</h5>
+                    <p class="card-text">Um jogo interativo sobre Inteligência Artificial, explorando impactos e escolhas éticas.</p>
+                    <button type="button" class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#modal2">Ver projeto</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projeto 3 -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="img/projeto3.png" class="card-img-top" alt="Projeto Astronomia Scratch">
+                <div class="card-body">
+                    <h5 class="card-title">Explorando o Universo</h5>
+                    <p class="card-text">Projeto Scratch que ensina astronomia de forma interativa e educativa.</p>
+                    <button type="button" class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#modal3">Ver projeto</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<!-- Modais -->
+<!-- Modal Projeto 1 -->
+<div class="modal fade" id="modal1" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Minha Biblioteca</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+            </div>
+            <div class="modal-body">
+                <p>Página web para exibir livros favoritos, com CSS estilizado e fontes externas do Google Fonts.</p>
+                <img src="img/projeto1.png" class="img-fluid w-100" alt="Projeto Biblioteca Virtual">
+            </div>
+            <div class="modal-footer">
+                <a href="#" class="btn btn-primary" target="_blank">Ver projeto ao vivo</a>
+                <a href="#" class="btn btn-secondary" target="_blank">Ver código</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Projeto 2 -->
+<div class="modal fade" id="modal2" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Decidindo o Futuro</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+            </div>
+            <div class="modal-body">
+                <p>Um jogo interativo em HTML, CSS e JavaScript sobre ética e impactos da Inteligência Artificial.</p>
+                <img src="img/projeto2.png" class="img-fluid w-100" alt="Projeto IA Interativo">
+            </div>
+            <div class="modal-footer">
+                <a href="#" class="btn btn-primary" target="_blank">Ver projeto ao vivo</a>
+                <a href="#" class="btn btn-secondary" target="_blank">Ver código</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Projeto 3 -->
+<div class="modal fade" id="modal3" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Explorando o Universo</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+            </div>
+            <div class="modal-body">
+                <p>Aplicação educativa em Scratch sobre astronomia, constelações e eclipses.</p>
+                <img src="img/projeto3.png" class="img-fluid w-100" alt="Projeto Astronomia Scratch">
+            </div>
+            <div class="modal-footer">
+                <a href="#" class="btn btn-primary" target="_blank">Ver projeto ao vivo</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="container text-center py-5">
+    <h2>Entre em contato</h2>
+    <p>
+        <i class="bi bi-github"></i>
+        <a href="https://github.com/femascheti" target="_blank">GitHub</a>
+    </p>
+    <p class="text-muted">&copy; 2024 Fernanda Mascheti</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+:root {
+    --cor-principal: #6E859F;
+    --cor-secundaria: #284260;
+    --cor-destaque: #C92BFC;
+}
+
+body {
+    font-family: 'Chakra Petch', sans-serif;
+    color: var(--cor-principal);
+    background-color: #f9f9f9;
+}
+
+h1, h2, h5 {
+    color: var(--cor-secundaria);
+    font-weight: 700;
+}
+
+.lead, .btn-link {
+    color: var(--cor-destaque);
+    font-weight: 700;
+}
+
+a, .btn-link:hover {
+    color: var(--cor-principal);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--cor-destaque);
+}
